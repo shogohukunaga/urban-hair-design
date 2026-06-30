@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>URBAN hair design｜安城市篠目町のプライベート美容室</title>
+<meta name="description" content="愛知県安城市篠目町のプライベート美容室 URBAN hair design。完全予約制で、髪本来の素材美を活かすカット・カラー・縮毛矯正・ヘッドスパをご提供します。ご予約は電話・LINEから。">
+<link rel="canonical" href="https://urbanhairdesign.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="URBAN hair design｜安城市篠目町のプライベート美容室">
+<meta property="og:description" content="完全予約制のプライベート美容室。髪もココロも癒されるひとときを。">
+<meta property="og:url" content="https://urbanhairdesign.example/">
+<meta property="og:image" content="image/hero-entrance.png">
+<!-- CSSはこの <style> 内にまとめる（design-spec.md＝モノクローム×ミニマルに合わせて全面的に書き換え） -->
+<style>
+:root{
+  /* design-spec: モノクローム。teal等は不採用 */
+  --ink:#1a1a1a;       /* 見出し・本文 */
+  --sub:#777;          /* 補足 */
+  --line:#e5e5e5;      /* 罫線 */
+  --bg-sub:#f6f5f3;    /* 極薄グレーの地 */
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;color:var(--ink);background:#fff;overflow-x:hidden;
+  font-family:"Zen Kaku Gothic New","Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic Medium","Yu Gothic",system-ui,sans-serif;
+  line-height:1.9;font-size:16px;font-weight:400;-webkit-font-smoothing:antialiased;}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px;}
+
+/* 英字ラベル：トラッキング広め */
+.en{font-family:"Helvetica Neue",Arial,sans-serif;letter-spacing:.32em;font-size:11px;color:var(--sub);
+  text-transform:uppercase;display:block;font-weight:500;}
+.line{display:inline-block;}
+
+/* 下線テキストリンク（millor風）。塗りつぶさない */
+.tlink{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;
+  font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600;text-transform:uppercase;
+  padding-bottom:6px;border-bottom:1px solid var(--ink);transition:.25s;}
+.tlink:hover{gap:16px;opacity:.6;}
+
+/* CTAは黒の角型（pillにしない・角丸ほぼ0） */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;
+  border-radius:2px;padding:16px 34px;font-size:14px;letter-spacing:.08em;transition:.25s;
+  border:1px solid var(--ink);cursor:pointer;}
+.btn-fill{background:var(--ink);color:#fff;}
+.btn-fill:hover{background:#fff;color:var(--ink);}
+.btn-line{background:#fff;color:var(--ink);}
+.btn-line:hover{background:var(--ink);color:#fff;}
+.req{background:#f0eee9;border:1px solid #d9d4c8;color:#8a7a4d;font-size:10px;padding:1px 6px;border-radius:3px;letter-spacing:.04em;}
+
+/* 細い区切りライン装飾 */
+.rule{width:48px;height:1px;background:var(--ink);margin:0 auto;}
+
+/* ===== Header（sticky・追従必須） ===== */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;}
+/* 文字ロゴ（丸マークは使わない） */
+.brand{line-height:1.1;}
+.brand .name{font-size:22px;letter-spacing:.18em;font-weight:500;
+  font-family:"Helvetica Neue",Arial,sans-serif;text-transform:uppercase;}
+.brand .name b{font-weight:700;}
+.brand small{display:block;font-size:9px;letter-spacing:.34em;color:var(--sub);margin-top:4px;text-transform:uppercase;}
+nav.main ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;font-size:13px;letter-spacing:.1em;font-weight:500;}
+nav.main a{padding-bottom:4px;border-bottom:1px solid transparent;transition:.2s;}
+nav.main a:hover,nav.main a.active{border-color:var(--ink);}
+.head-cta{display:flex;align-items:center;gap:14px;}
+.head-cta .tel{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:16px;letter-spacing:.04em;}
+.head-cta .tel small{display:block;font-size:9px;letter-spacing:.2em;color:var(--sub);font-weight:500;}
+.hamb{display:none;background:none;border:none;font-size:24px;color:var(--ink);cursor:pointer;}
+
+/* ===== Hero（全面写真＋中央キャッチ） ===== */
+.hero{position:relative;height:calc(100vh - 80px);min-height:560px;
+  background:url('image/hero-entrance.png') center/cover no-repeat;color:#fff;display:grid;place-items:center;text-align:center;}
+.hero::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.32);}
+.hero .inner{position:relative;z-index:2;padding:0 24px;}
+.hero .en{color:rgba(255,255,255,.85);margin-bottom:26px;}
+.hero h1{font-size:34px;line-height:2.1;margin:0;font-weight:500;letter-spacing:.14em;
+  text-shadow:0 2px 20px rgba(0,0,0,.3);}
+.hero h1 .line{display:block;}
+.hero .sub{margin-top:26px;font-size:14px;letter-spacing:.16em;color:rgba(255,255,255,.92);}
+.scroll{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:2;
+  font-family:"Helvetica Neue",Arial,sans-serif;font-size:10px;letter-spacing:.3em;color:#fff;text-transform:uppercase;}
+.scroll span{display:block;width:1px;height:46px;background:#fff;margin:10px auto 0;animation:scr 2s infinite;transform-origin:top;}
+@keyframes scr{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ===== Section base（ゆったり余白） ===== */
+section{padding:130px 0;}
+.sec-head{text-align:center;margin-bottom:64px;}
+.sec-head .en{margin-bottom:18px;}
+.sec-head h2{font-size:26px;margin:0;font-weight:500;letter-spacing:.14em;line-height:1.7;}
+.sec-head .rule{margin-top:24px;}
+
+/* ===== Concept ===== */
+.concept{background:var(--bg-sub);}
+.concept .inner{max-width:720px;margin:0 auto;text-align:center;}
+.concept h2{font-size:25px;line-height:2.2;font-weight:500;letter-spacing:.1em;margin:0 0 30px;}
+.concept p{color:#555;font-size:15.5px;margin:0 0 18px;}
+.concept .word{margin-top:40px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:13px;
+  letter-spacing:.2em;color:var(--sub);line-height:2.2;}
+
+/* ===== Gallery（写真主役・枠/影なし） ===== */
+.gallery .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;}
+.gallery figure{margin:0;position:relative;overflow:hidden;aspect-ratio:3/4;}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:.6s;}
+.gallery figure:hover img{transform:scale(1.04);}
+.gallery figcaption{position:absolute;left:0;bottom:0;width:100%;padding:30px 18px 16px;color:#fff;
+  font-size:12px;letter-spacing:.16em;background:linear-gradient(transparent,rgba(0,0,0,.55));}
+.gallery .more{text-align:center;margin-top:50px;}
+
+/* ===== Menu（英語ラベル＋価格） ===== */
+.menu .list{max-width:760px;margin:0 auto;border-top:1px solid var(--line);}
+.menu .item{display:flex;justify-content:space-between;align-items:baseline;gap:24px;
+  padding:24px 4px;border-bottom:1px solid var(--line);}
+.menu .item .ttl{display:flex;flex-direction:column;gap:6px;}
+.menu .item .en{letter-spacing:.24em;}
+.menu .item .ja{font-size:16px;letter-spacing:.04em;}
+.menu .item .price{font-family:"Helvetica Neue",Arial,sans-serif;font-size:17px;white-space:nowrap;letter-spacing:.02em;}
+.menu .note{text-align:center;color:var(--sub);font-size:12px;letter-spacing:.08em;margin-top:22px;}
+.menu .more{text-align:center;margin-top:46px;}
+
+/* ===== Staff ===== */
+.staff{background:var(--bg-sub);}
+.staff .grid{display:grid;grid-template-columns:380px 1fr;gap:64px;align-items:center;max-width:980px;margin:0 auto;}
+.staff .photo{aspect-ratio:4/5;overflow:hidden;}
+.staff .photo img{width:100%;height:100%;object-fit:cover;}
+.staff .role{margin-bottom:14px;}
+.staff h3{font-size:24px;margin:0 0 6px;font-weight:500;letter-spacing:.08em;}
+.staff h3 small{font-family:"Helvetica Neue",Arial;font-size:12px;letter-spacing:.2em;color:var(--sub);display:block;margin-top:6px;}
+.staff p{color:#555;font-size:15px;margin:18px 0;}
+.staff .award{font-size:13px;color:var(--sub);letter-spacing:.04em;border-left:1px solid var(--ink);padding-left:14px;}
+
+/* ===== Salon（設備・左右分割ではなく帯＋テキスト） ===== */
+.salon .grid{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;}
+.salon .ph{min-height:440px;background-size:cover;background-position:center;}
+.salon .tx{padding:90px 64px;display:flex;flex-direction:column;justify-content:center;}
+.salon .tx .en{margin-bottom:18px;}
+.salon .tx h3{font-size:22px;font-weight:500;letter-spacing:.08em;margin:0 0 22px;line-height:1.9;}
+.salon .tx p{color:#555;font-size:15px;margin:0 0 16px;}
+
+/* ===== Access ===== */
+.access .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;max-width:1040px;margin:0 auto;}
+.access dl{display:grid;grid-template-columns:96px 1fr;gap:0;margin:0;border-top:1px solid var(--line);}
+.access dt,.access dd{padding:18px 4px;border-bottom:1px solid var(--line);margin:0;}
+.access dt{font-size:11px;letter-spacing:.18em;color:var(--sub);font-family:"Helvetica Neue",Arial,sans-serif;text-transform:uppercase;align-self:center;}
+.access dd{font-size:15px;letter-spacing:.04em;}
+.access .pay{margin-top:22px;}
+.access .pay img{max-width:300px;}
+.map{height:100%;min-height:420px;background:#eee;overflow:hidden;}
+.map iframe{width:100%;height:100%;border:0;}
+
+/* ===== CTA band ===== */
+.ctaband{background:var(--ink);color:#fff;text-align:center;padding:110px 0;}
+.ctaband .en{color:rgba(255,255,255,.6);margin-bottom:22px;}
+.ctaband h2{font-size:24px;margin:0 0 14px;font-weight:500;letter-spacing:.1em;line-height:1.9;}
+.ctaband p{margin:0 0 34px;color:rgba(255,255,255,.8);font-size:14px;letter-spacing:.06em;}
+.ctaband .tel{font-family:"Helvetica Neue",Arial,sans-serif;font-size:42px;font-weight:700;letter-spacing:.04em;}
+.ctaband .small{font-size:12px;color:rgba(255,255,255,.7);letter-spacing:.1em;margin-top:8px;}
+.ctaband .acts{display:flex;gap:16px;justify-content:center;margin-top:34px;flex-wrap:wrap;}
+.ctaband .btn-line{background:transparent;color:#fff;border-color:#fff;}
+.ctaband .btn-line:hover{background:#fff;color:var(--ink);}
+
+/* ===== Footer ===== */
+footer.site{background:#fff;color:var(--sub);font-size:13px;padding:70px 0 40px;border-top:1px solid var(--line);}
+footer.site .top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start;}
+footer.site .name{font-size:20px;letter-spacing:.18em;color:var(--ink);font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;text-transform:uppercase;margin-bottom:14px;}
+footer.site .addr{letter-spacing:.04em;line-height:2;}
+footer.site nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12px;letter-spacing:.1em;}
+footer.site nav a{border-bottom:1px solid transparent;padding-bottom:2px;}
+footer.site nav a:hover{border-color:var(--ink);color:var(--ink);}
+footer.site .copy{margin-top:46px;border-top:1px solid var(--line);padding-top:20px;font-size:11px;letter-spacing:.1em;color:#aaa;font-family:"Helvetica Neue",Arial,sans-serif;}
+
+/* ===== モバイル固定CTAバー ===== */
+.mbar{display:none;}
+
+/* ===== Responsive ===== */
+@media(max-width:920px){
+  .wrap{padding:0 22px;}
+  nav.main{position:fixed;inset:0 0 0 auto;width:76%;max-width:320px;background:#fff;
+    transform:translateX(100%);transition:.3s;box-shadow:-8px 0 40px rgba(0,0,0,.12);padding:100px 32px;z-index:55;}
+  nav.main.open{transform:translateX(0);}
+  nav.main ul{flex-direction:column;gap:0;}
+  nav.main li{border-bottom:1px solid var(--line);padding:16px 0;}
+  .head-cta .tel{font-size:14px;}
+  .hamb{display:block;z-index:60;}
+  section{padding:80px 0;}
+  .hero h1{font-size:25px;line-height:1.95;}
+  .gallery .grid{grid-template-columns:1fr 1fr;}
+  .staff .grid{grid-template-columns:1fr;gap:36px;}
+  .staff .photo{max-width:320px;margin:0 auto;}
+  .salon .grid{grid-template-columns:1fr;}
+  .salon .ph{min-height:300px;order:1;}
+  .salon .tx{order:2;padding:54px 28px;}
+  .access .grid{grid-template-columns:1fr;gap:32px;}
+  .map{min-height:300px;}
+  .ctaband{padding:80px 0 100px;}
+  .ctaband .tel{font-size:32px;}
+  /* モバイル固定CTAバー */
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;}
+  .mbar a{flex:1;text-align:center;padding:15px 0;font-size:13px;letter-spacing:.08em;font-weight:600;color:#fff;}
+  .mbar .tel{background:var(--ink);}
+  .mbar .line{background:#06c755;}
+  body{padding-bottom:52px;}
+}
+@media(max-width:430px){
+  .hero h1{font-size:21px;}
+  .menu .item{flex-direction:column;gap:8px;}
+  .gallery figure{aspect-ratio:1/1;}
+}
+</style>
+<!-- LLMO: 構造化データ（確定した事実のみ。未確定は記載しない） -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HairSalon",
+  "name":"URBAN hair design",
+  "description":"愛知県安城市篠目町のプライベート美容室。完全予約制で、髪本来の素材美を活かす施術を提供します。",
+  "image":"image/hero-entrance.png",
+  "url":"https://urbanhairdesign.example/",
+  "telephone":"+81-566-87-0175",
+  "priceRange":"¥¥",
+  "address":{
+    "@type":"PostalAddress",
+    "postalCode":"446-0073",
+    "addressRegion":"愛知県",
+    "addressLocality":"安城市",
+    "streetAddress":"篠目町池下196番地",
+    "addressCountry":"JP"
+  },
+  "openingHoursSpecification":[{
+    "@type":"OpeningHoursSpecification",
+    "dayOfWeek":["Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens":"09:30","closes":"18:30"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"予約は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"完全予約制です。お電話（0566-87-0175）またはLINEからご予約ください。"}},
+    {"@type":"Question","name":"定休日はいつですか？","acceptedAnswer":{"@type":"Answer","text":"毎週月曜日・火曜日が定休日です。営業時間は9:30〜18:30です。"}},
+    {"@type":"Question","name":"駐車場はありますか？","acceptedAnswer":{"@type":"Answer","text":"店舗前に3台分の駐車スペースをご用意しています。"}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="name"><b>URBAN</b> hair design<small>Anjo / Aichi</small></span>
+    </a>
+    <nav class="main" id="nav">
+      <ul>
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="concept.html">Concept</a></li>
+        <li><a href="staff.html">Staff</a></li>
+        <li><a href="access.html">Access</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="head-cta">
+      <a class="tel" href="tel:0566870175">0566-87-0175<small>9:30 - 18:30 / 完全予約制</small></a>
+      <button class="hamb" id="hamb" aria-label="メニュー">≡</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" style="padding:0">
+  <div class="inner">
+    <span class="en">Private Hair Salon — Anjo</span>
+    <h1>
+      <span class="line">プライベートサロンで</span>
+      <span class="line">髪もココロも癒される</span>
+    </h1>
+    <p class="sub">URBAN hair design</p>
+  </div>
+  <div class="scroll">Scroll<span></span></div>
+</section>
+
+<!-- ===== Concept ===== -->
+<section class="concept">
+  <div class="wrap">
+    <div class="inner">
+      <span class="en" style="margin-bottom:24px">Concept</span>
+      <h2><span class="line">髪本来の素材美を、</span><span class="line">損なわず、美しく。</span></h2>
+      <p>名古屋で15年、そして安城で。お客様一人ひとりの髪と心に寄り添う、完全予約制のプライベートサロンです。丁寧なカウンセリングとオーガニックプロダクツで、髪と心を一新するひとときをお届けします。</p>
+      <p class="word">U &middot; Useful　R &middot; Refresh　B &middot; Beautiful<br>A &middot; And　N &middot; Natural</p>
+      <div style="margin-top:44px"><a class="tlink" href="concept.html">View Concept</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Gallery ===== -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">Salon</span>
+      <h2>清潔で、落ち着く空間</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="grid">
+      <figure><img src="image/interior-reception.png" alt="URBAN hair design の受付・待合スペース"><figcaption>RECEPTION</figcaption></figure>
+      <figure><img src="image/interior-chairs.png" alt="木の質感を活かしたセット席"><figcaption>STYLING</figcaption></figure>
+      <figure><img src="image/spa-bed.png" alt="フルフラットのYUMEシャンプー台"><figcaption>SPA</figcaption></figure>
+    </div>
+    <div class="more"><a class="tlink" href="concept.html">View Salon</a></div>
+  </div>
+</section>
+
+<!-- ===== Menu ===== -->
+<section class="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">Menu</span>
+      <h2>メニュー・料金</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="list">
+      <div class="item"><div class="ttl"><span class="en">Cut</span><span class="ja">大人カット</span></div><span class="price">¥4,500</span></div>
+      <div class="item"><div class="ttl"><span class="en">Color</span><span class="ja">カラー</span></div><span class="price">¥5,000〜</span></div>
+      <div class="item"><div class="ttl"><span class="en">Perm</span><span class="ja">パーマ</span></div><span class="price">¥7,000〜</span></div>
+      <div class="item"><div class="ttl"><span class="en">Straight</span><span class="ja">縮毛矯正</span></div><span class="price">¥16,000</span></div>
+      <div class="item"><div class="ttl"><span class="en">Head Spa</span><span class="ja">ヘッドセラピスパ</span></div><span class="price">¥6,000〜</span></div>
+    </div>
+    <p class="note">表示はすべて税抜価格です。料金の詳細はメニューページをご覧ください。</p>
+    <div class="more"><a class="tlink" href="menu.html">View All Menu</a></div>
+  </div>
+</section>
+
+<!-- ===== Staff ===== -->
+<section class="staff">
+  <div class="wrap">
+    <div class="grid">
+      <div class="photo"><img src="image/staff-myonai.png" alt="オーナースタイリスト 明内洋子"></div>
+      <div>
+        <span class="en role">Owner / Stylist</span>
+        <h3>明内 洋子<small>Yoko Myonai</small></h3>
+        <p>名古屋で美容師として15年のキャリアを積み、2019年に安城市でURBAN hair designを開店。セット・ヘアアレンジを得意とし、お客様の髪と心に寄り添う施術を大切にしています。</p>
+        <p class="award">Group CINQ's Festival vol.8 アップスタイル部門 優勝（2011年）</p>
+        <div style="margin-top:32px"><a class="tlink" href="staff.html">View Profile</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Salon facilities ===== -->
+<section class="salon" style="padding:0">
+  <div class="grid">
+    <div class="ph" style="background-image:url('image/spa-scene.png')"></div>
+    <div class="tx">
+      <span class="en">Relax</span>
+      <h3><span class="line">YUMEシャンプー台で、</span><span class="line">深いリラクゼーションを。</span></h3>
+      <p>フルフラットチェアのYUMEシャンプー台を導入。丁寧なシャンプーとヘッドセラピスパで、施術そのものを癒しの時間に変えます。</p>
+      <p>髪にやさしいオーガニックプロダクツを使用し、素材美を引き出します。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Access ===== -->
+<section class="access">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">Access</span>
+      <h2>店舗案内・アクセス</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="grid">
+      <div>
+        <dl>
+          <dt>Address</dt><dd>〒446-0073<br>愛知県安城市篠目町池下196番地</dd>
+          <dt>Tel</dt><dd><a href="tel:0566870175">0566-87-0175</a></dd>
+          <dt>Hours</dt><dd>9:30 〜 18:30（完全予約制）</dd>
+          <dt>Closed</dt><dd>毎週月曜日・火曜日</dd>
+          <dt>Parking</dt><dd>店舗前 3台</dd>
+          <dt>Access</dt><dd>県道12号線沿い／セブンイレブン近く</dd>
+        </dl>
+        <div class="pay">
+          <span class="en" style="margin-bottom:10px">Credit Card</span>
+          <img src="image/payment-cards.png" alt="利用可能なクレジットカード：VISA / MasterCard / JCB / Diners Club / American Express">
+        </div>
+      </div>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%AE%89%E5%9F%8E%E5%B8%82%E7%AF%A0%E7%9B%AE%E7%94%BA%E6%B1%A0%E4%B8%8B196&output=embed" loading="lazy" title="URBAN hair design の地図"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA band ===== -->
+<section class="ctaband" style="padding:110px 0">
+  <div class="wrap">
+    <span class="en">Reservation</span>
+    <h2>ご予約・お問い合わせ</h2>
+    <p>完全予約制です。お電話またはLINEよりお気軽にどうぞ。</p>
+    <div class="tel">0566-87-0175</div>
+    <p class="small">受付 9:30 - 18:30 / 定休 月・火</p>
+    <div class="acts">
+      <a class="btn btn-line" href="tel:0566870175">電話で予約する</a>
+      <!-- LINE公式アカウントURL未提供 -->
+      <a class="btn btn-line" href="#"><span class="req">要記入</span>&nbsp;LINEで予約する</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="site">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="name">URBAN hair design</div>
+        <p class="addr">〒446-0073 愛知県安城市篠目町池下196番地<br>TEL 0566-87-0175 ／ 9:30-18:30 ／ 定休 月・火</p>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="concept.html">Concept</a>
+        <a href="staff.html">Staff</a>
+        <a href="access.html">Access</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="copy">© URBAN hair design. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- モバイル固定CTAバー -->
+<div class="mbar">
+  <a class="tel" href="tel:0566870175">☎ 電話予約</a>
+  <a class="line" href="#">LINE予約</a>
+</div>
+
+<!-- JSはこの <script> 内にまとめる -->
+<script>
+(function () {
+  var hamb = document.getElementById('hamb');
+  var nav = document.getElementById('nav');
+  if (!hamb || !nav) return;
+  hamb.addEventListener('click', function () { nav.classList.toggle('open'); });
+  nav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { nav.classList.remove('open'); });
+  });
+})();
+</script>
+</body>
+</html>

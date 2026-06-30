@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://urbanhairdesign.example/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://urbanhairdesign.example/menu.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://urbanhairdesign.example/concept.html</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://urbanhairdesign.example/staff.html</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://urbanhairdesign.example/access.html</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://urbanhairdesign.example/contact.html</loc><changefreq>yearly</changefreq><priority>0.8</priority></url>
+</urlset>
